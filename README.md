@@ -70,9 +70,7 @@ Evaluate the trained model on test images and verify the classification accuracy
 
 ## PROGRAM
 
-### Name: G.Ramanujam
 
-### Register Number: 212224240129
 
 ```python
 import torch
